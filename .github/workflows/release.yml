@@ -100,7 +100,7 @@ jobs:
           Copy-Item "dist/setup.ps1" "packaging/windows/setup.ps1" -Force
 
       - name: Compile GUI installer
-        uses: Minionguyjpro/Inno-Setup-Action@e3458b12721a98eee2112ea817d1a50467d6cbec # v1.2.6
+        uses: Minionguyjpro/Inno-Setup-Action@36e43b836ce2c78d21787b1f7183caf85c60ba05 # v1.3.0
         with:
           path: packaging/windows/ublockdns.iss
           options: /DMyAppVersion=${{ github.ref_name }}
